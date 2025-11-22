@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses – Umme Sulaim’s Academy</title>
+    <style>
+    .navbar {
+      background: #142b55;
+      color: #fff;
+      padding: 0;
+      text-align: center;
+    }
+    .navbar nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      padding: 0;
+    }
+    .navbar nav ul li {
+      margin: 14px 32px 16px 32px;
+    }
+    .navbar nav ul li a {
+      color: #fff;
+      font-size: 2em;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.16s;
+    }
+    .navbar nav ul li a:hover {
+      color: #74bbf7;
+    }
+    @media (max-width: 600px) {
+      .navbar nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+      .navbar nav ul li {
+        margin: 10px 0;
+      }
+      .navbar nav ul li a {
+        font-size: 1.32em;
+      }
+    }
+    .floating-icons {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      display: flex;
+      flex-direction: row;
+      gap: 13px;
+      z-index: 99;
+    }
+    .floating-icons a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #274882;
+      box-shadow: 0 2px 8px #aaa;
+      transition: background 0.18s, box-shadow 0.16s;
+    }
+    .floating-icons a:hover {
+      background: #467cc6;
+      box-shadow: 0 4px 8px #888;
+    }
+    .floating-icons img {
+      width: 30px;
+      height: 30px;
+      background: none;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    .container { max-width: 780px; margin: 36px auto 0 auto; padding: 0 18px; }
+    .courses { background: #fff; border-radius: 12px; box-shadow: 0 2px 10px #eee; margin-bottom: 28px; padding: 26px 18px; }
+    h1, h2 { color:#274882; }
+    ul.course-list { margin: 0 0 0 22px; padding: 0; }
+    ul.course-list li { font-size: 1.13em; margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+  <!-- Navbar (blue bar) -->
+  <div class="navbar">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="student-registration.html">Student Registration</a></li>
+        <li><a href="teacher-registration.html">Teacher Registration</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  
+  <!-- Logo centered under nav -->
+  <div style="width:100%; text-align:center; margin-top:18px; margin-bottom:14px;">
+    <img src="images/your-logo.png" alt="Umme Sulaim's Academy Logo" style="height:58px;">
+  </div>
+  
+  <!-- Page main content begins below -->
+  <div class="container">
+    <div class="courses">
+        <h1>Our Courses – Tajweed, Hifz & Arabic</h1>
+        <ul class="course-list">
+            <li>📖 <b>Tajweed (Under 10 yrs)</b> – ₹699 (20% admin) – Focus: pronunciation &amp; recitation — Zoom link after payment</li>
+            <li>📚 <b>Tajweed (10+ yrs)</b> – ₹799 (20% admin) – Focus: rules &amp; practical reading — Zoom link after payment</li>
+            <li>🕌 <b>Hifz-e-Qur’an</b> – ₹799 (20% admin) – Memorization w/ Tajweed &amp; revision — Zoom link after payment</li>
+            <li>🗣️ <b>Arabic (10th / Inter / Degree)</b> – ₹1,099 (20% admin) – Grammar &amp; communication — Zoom link after payment</li>
+        </ul>
+        <div style="margin-top:12px; color: #384457; font-size:1.13em;">
+            <b>Payment (UPI):</b> <span style="letter-spacing:1px;">9848153469@yb1</span>
+        </div>
+    </div>
+  </div>
+  
+  <!-- Social Media Floating Icons -->
+  <div class="floating-icons">
+    <a href="https://wa.me/919848153469" target="_blank" title="WhatsApp">
+      <img src="images/whatsapp.png" alt="WhatsApp" />
+    </a>
+    <a href="https://facebook.com/" target="_blank" title="Facebook">
+      <img src="images/facebook.png" alt="Facebook" />
+    </a>
+    <a href="https
